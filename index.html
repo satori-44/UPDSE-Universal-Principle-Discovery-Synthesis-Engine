@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>satori — Project Atlas &amp; Portfolio</title>
+  <meta name="description" content="satori (@satori-44) — interactive spatial portfolio of AI systems, frameworks, and creative tools. Explore Open-Taste-Board (Stillhouse), Universal Agent Blueprint, CRAFT, and more." />
+  <meta name="theme-color" content="#1f3d14" />
+  <link rel="icon" type="image/png" href="./assets/portrait.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="outer-stage">
+    <main class="atlas-frame" id="atlas-frame" aria-label="Interactive portfolio map">
+
+      <!-- Aerial 3D Map Layer -->
+      <div class="map-viewport" id="map-viewport">
+        <div class="map-world" id="map-world">
+          <div class="map-landing-zone" id="landing-zone"></div>
+
+          <!-- Decorative telemetry tags -->
+          <span class="map-tag map-tag-pill" style="left: 57.5%; top: 27%;">React</span>
+          <span class="map-tag map-tag-pill" style="left: 69%; top: 35%;">AI · Live</span>
+          <span class="map-tag map-tag-pill" style="left: 43%; top: 18%;">Skill</span>
+          <span class="map-tag map-tag-pill" style="left: 88%; top: 24%;">Testing</span>
+          <span class="map-tag map-dot-green" style="left: 60%; top: 24%;"></span>
+          <span class="map-tag map-dot-green" style="left: 77%; top: 20%;"></span>
+          <span class="map-tag map-dot-green" style="left: 40%; top: 63%;"></span>
+          <span class="map-dot-square" style="left: 56.5%; top: 31%;"></span>
+          <span class="map-dot-square" style="left: 29%; top: 40%;"></span>
+
+          <!-- Project Pins -->
+          <button class="map-pin is-active" data-pin="0" style="left: 63%; top: 32%;" aria-label="Select Stillhouse (Open-Taste-Board)">
+            <span class="pin-ring"></span>
+            <span class="pin-core pin-dark">01</span>
+            <span class="pin-label">Stillhouse</span>
+          </button>
+          <button class="map-pin" data-pin="1" style="left: 49%; top: 25%;" aria-label="Select Universal Agent Blueprint">
+            <span class="pin-ring"></span>
+            <span class="pin-core pin-dark">02</span>
+            <span class="pin-label">Agent Blueprint</span>
+          </button>
+          <button class="map-pin" data-pin="2" style="left: 21%; top: 23%;" aria-label="Select CRAFT Framework">
+            <span class="pin-core pin-dark">03</span>
+            <span class="pin-label">CRAFT</span>
+          </button>
+          <button class="map-pin" data-pin="3" style="left: 83%; top: 27%;" aria-label="Select Verify AI Output">
+            <span class="pin-core pin-dark">04</span>
+            <span class="pin-label">Verify AI</span>
+          </button>
+          <button class="map-pin" data-pin="4" style="left: 46%; top: 56%;" aria-label="Select Way of Water">
+            <span class="pin-core pin-dark">05</span>
+            <span class="pin-label">Way of Water</span>
+          </button>
+          <button class="map-pin" data-pin="5" style="left: 87%; top: 62%;" aria-label="Select TRI-FORGE">
+            <span class="pin-core pin-dark">06</span>
+            <span class="pin-label">TRI-FORGE</span>
+          </button>
+          <button class="map-pin" data-pin="6" style="left: 13%; top: 46%;" aria-label="Select UAMF Continuity">
+            <span class="pin-core pin-dark">07</span>
+            <span class="pin-label">UAMF</span>
+          </button>
+          <button class="map-pin map-pin-portrait" data-pin="7" style="left: 72%; top: 71%;" aria-label="Select satori profile">
+            <span class="pin-ring"></span>
+            <span class="pin-avatar"><img src="./assets/portrait.png" alt="" /></span>
+            <span class="pin-label pin-label-dark">@satori-44</span>
+          </button>
+        </div>
+        <div class="map-vignette"></div>
+      </div>
+
+      <!-- Top Navigation Bar -->
+      <header class="hud-top" data-depth="18">
+        <nav class="nav-bar" aria-label="Primary">
+          <a href="#" class="brand" id="brand-home" aria-label="satori home overview">
+            <svg class="brand-mark" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <path d="M14 13C9 13 5.5 9.5 5.5 4.5C10.5 4.5 14 8 14 13Z" fill="currentColor"/>
+              <path d="M15 13C15 8 18.5 4.5 23.5 4.5C23.5 9.5 20 13 15 13Z" fill="currentColor"/>
+              <path d="M14 15C9 15 5.5 18.5 5.5 23.5C10.5 23.5 14 20 14 15Z" fill="currentColor"/>
+              <path d="M15 15C15 20 18.5 23.5 23.5 23.5C23.5 18.5 20 15 15 15Z" fill="currentColor"/>
+            </svg>
+            <span class="brand-name">satori</span>
+          </a>
+
+          <div class="nav-links">
+            <button class="nav-pill is-active" data-nav="overview" type="button">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6.5" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="10" r="2.2" fill="currentColor"/></svg>
+              Overview
+            </button>
+            <button class="nav-pill" data-nav="projects" type="button">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 7.5 10 4l7 3.5-7 3.5-7-3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m3 11 7 3.5 7-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              Projects
+            </button>
+            <button class="nav-pill" data-nav="stack" type="button">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 14V9m6 5V5m6 9v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              Stack
+            </button>
+            <button class="nav-pill" data-nav="about" type="button">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="7" r="3.2" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 16c.8-3 2.8-4.2 5.5-4.2s4.7 1.2 5.5 4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              About
+            </button>
+            <a class="nav-pill" href="https://github.com/satori-44" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              GitHub
+            </a>
+          </div>
+        </nav>
+
+        <button class="top-plus-btn" id="open-connect-btn" type="button" aria-label="Open profile and links">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 5v10M5 10h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+
+      <!-- Sub-header telemetry bar -->
+      <div class="hud-subbar" data-depth="12">
+        <div class="course-meta">
+          <span class="course-dot"></span>
+          <span>satori Atlas Course</span>
+          <span class="sep">·</span>
+          <span>8 Original Works</span>
+          <span class="sep hide-sm">·</span>
+          <span class="hide-sm">Open Source &amp; AI Systems</span>
+        </div>
+        <div class="subbar-actions">
+          <div class="view-switch-wrap">
+            <button class="glass-pill" id="view-mode-btn" type="button" aria-expanded="false">
+              Map View <span class="caret">▾</span>
+            </button>
+            <div class="dropdown-menu dropdown-dark" id="view-mode-menu" hidden>
+              <button type="button" data-viewmode="course">Aerial Course</button>
+              <button type="button" data-viewmode="top">Top-Down Plan</button>
+              <button type="button" data-viewmode="grid">Projects Grid</button>
+            </div>
+          </div>
+          <a class="green-pill" href="https://github.com/satori-44" target="_blank" rel="noopener noreferrer">
+            GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Left HUD Cluster -->
+      <aside class="hud-left" aria-label="Portfolio filters and metrics" data-depth="14">
+        <div class="left-tabs">
+          <button class="green-pill is-on" id="left-tab-stats" type="button">Statistics</button>
+          <button class="plain-white-btn" id="left-tab-notes" type="button">Notes</button>
+        </div>
+
+        <div class="filter-wrap">
+          <button class="yellow-pill filter-btn" id="filter-btn" type="button" aria-expanded="false">
+            <span id="filter-btn-label">Category: All</span> <span class="caret">▾</span>
+          </button>
+          <div class="dropdown-menu dropdown-yellow" id="filter-menu" hidden>
+            <button type="button" data-filter="all" class="is-selected">All Projects</button>
+            <button type="button" data-filter="ai">AI &amp; Agents</button>
+            <button type="button" data-filter="knowledge">Knowledge &amp; Practice</button>
+            <button type="button" data-filter="creative">Creative, 3D &amp; Apps</button>
+          </div>
+        </div>
+
+        <div class="hud-bubbles" id="hud-bubbles">
+          <div class="olive-bubble bubble-one">
+            <strong>7</strong>
+            <span>Original<br/>Projects</span>
+          </div>
+          <div class="olive-bubble bubble-two">
+            <strong>91</strong>
+            <span>Public<br/>Repos</span>
+          </div>
+          <span class="mini-green-pip" style="right:-8px; top:10px;"></span>
+        </div>
+
+        <div class="left-stats-stack" id="left-stats-stack">
+          <button class="white-stat-pill" id="stat-selected-pill" type="button">
+            <span class="stat-left"><i class="mini-ring-icon"></i> Selected</span>
+            <strong id="stat-selected-val">01 / 08</strong>
+          </button>
+          <a class="white-stat-pill" href="https://open-taste-board.vercel.app" target="_blank" rel="noopener noreferrer">
+            <span class="stat-left"><i class="mini-bolt-icon">↯</i> Live App</span>
+            <strong>Stillhouse ↗</strong>
+          </a>
+
+          <div class="black-card left-metric-card" id="left-metric-card">
+            <div class="metric-head">
+              <h3 id="metric-card-title">Project Focus</h3>
+              <button class="metric-dropdown-toggle" id="metric-mode-btn" type="button" title="Switch metric view">
+                <span id="metric-mode-label">Focus · %</span> <span class="chev">▾</span>
+              </button>
+            </div>
+            <div class="segmented-bar" id="segmented-bar" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="metric-rows" id="metric-rows"></div>
+            <button class="card-edge-plus" id="next-project-plus" type="button" aria-label="Next project">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M10 5v10M5 10h10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+
+          <div class="left-bottom-pills">
+            <span class="glass-pill subtle-pill">Originals only</span>
+            <button class="green-pill" id="open-more-btn" type="button">More</button>
+          </div>
+        </div>
+
+        <div class="black-card notes-card" id="notes-card" hidden>
+          <div class="metric-head">
+            <h3>Field Notes</h3>
+            <button class="notes-close" id="notes-close-btn" type="button" aria-label="Close notes">✕</button>
+          </div>
+          <p>“Building humane AI systems for personal knowledge, symbolic reflection, and meaningful action.”</p>
+          <p class="notes-sub">Every repo on this map is an original project — frameworks, AI skills, and creative tools designed to be adapted and remixed.</p>
+        </div>
+      </aside>
+
+      <!-- Right HUD Cluster -->
+      <aside class="hud-right" aria-label="Selected repository details" data-depth="20">
+        <div class="black-card detail-card" id="detail-card">
+          <div class="detail-head">
+            <h2 id="detail-title">Stillhouse</h2>
+            <div class="detail-select-wrap">
+              <button class="detail-chevron-btn" id="detail-chevron-btn" type="button" aria-label="Choose project" aria-expanded="false">▾</button>
+              <div class="dropdown-menu dropdown-dark detail-dropdown" id="detail-dropdown" hidden></div>
+            </div>
+          </div>
+
+          <div class="detail-section">
+            <div class="section-caption">
+              <span id="detail-repo-label">Open-Taste-Board · repo</span>
+              <span class="muted-pill">p ▸</span>
+            </div>
+            <div class="kv-row">
+              <span>Stack</span>
+              <strong id="detail-stack">TypeScript · React</strong>
+            </div>
+            <div class="kv-row">
+              <span>GitHub · size</span>
+              <div class="dual-vals"><strong id="detail-stars">1 ★</strong><strong id="detail-size">38 MB</strong></div>
+            </div>
+          </div>
+
+          <div class="detail-section detail-focus-section">
+            <div class="section-caption">
+              <span>Focus areas · tags</span>
+            </div>
+            <div class="kv-row">
+              <span id="hl-label-0">Visual Canvas</span>
+              <div class="tag-vals" id="hl-val-0"><em>Spatial</em><em>UI</em></div>
+            </div>
+            <div class="kv-row">
+              <span id="hl-label-1">Gemini Curation</span>
+              <div class="tag-vals" id="hl-val-1"><em>AI</em><em>API</em></div>
+            </div>
+            <div class="kv-row">
+              <span id="hl-label-2">Multi-modal</span>
+              <div class="tag-vals" id="hl-val-2"><em>Media</em><em>Sync</em></div>
+            </div>
+          </div>
+
+          <div class="detail-actions">
+            <a class="yellow-pill action-link" id="detail-github-link" href="https://github.com/satori-44/Open-Taste-Board" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            <a class="ghost-pill action-link" id="detail-live-link" href="https://open-taste-board.vercel.app" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+          </div>
+        </div>
+
+        <div class="right-meta-below">
+          <div class="status-line">
+            <span class="status-copy">Theme<br/><small><strong>Craft</strong> · Intentional</small></span>
+            <svg class="sun-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M16 3v4m0 18v4M3 16h4m18 0h4M6.8 6.8l2.8 2.8m12.8 12.8 2.8 2.8M25.2 6.8l-2.8 2.8M9.6 22.4l-2.8 2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <button class="floating-yellow-cta" id="profile-yellow-btn" type="button" aria-label="About satori">
+            s
+          </button>
+        </div>
+      </aside>
+
+      <!-- Bottom Center Control Dock -->
+      <div class="hud-dock" data-depth="10" role="group" aria-label="Project map controls">
+        <button class="dock-icon-btn" id="dock-prev" type="button" aria-label="Previous project">‹</button>
+        <div class="dock-select-wrap">
+          <button class="dock-yellow-pill" id="dock-select-btn" type="button" aria-expanded="false">
+            <span id="dock-label">Repo 01 · Stillhouse</span> <span class="caret">▾</span>
+          </button>
+          <div class="dropdown-menu dropdown-dark dock-menu" id="dock-menu" hidden></div>
+        </div>
+        <button class="dock-icon-btn" id="dock-next" type="button" aria-label="Next project">›</button>
+        <span class="dock-divider"></span>
+        <button class="dock-reset-btn" id="dock-reset" type="button" title="Reset camera view" aria-label="Reset map view">
+          <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="M10 2v3m0 10v3M2 10h3m10 0h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="map-hint" id="map-hint">Drag map to explore · Scroll to zoom · Click pins to inspect</div>
+
+      <!-- Portfolio Projects Drawer -->
+      <div class="overlay-backdrop" id="projects-backdrop" hidden></div>
+      <section class="projects-drawer" id="projects-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+        <div class="drawer-header">
+          <div>
+            <span class="drawer-eyebrow">PORTFOLIO INDEX · @SATORI-44</span>
+            <h2 id="drawer-title">Original Projects</h2>
+          </div>
+          <div class="drawer-head-right">
+            <div class="drawer-filters" id="drawer-filters">
+              <button type="button" class="drawer-chip is-active" data-drawer-filter="all">All</button>
+              <button type="button" class="drawer-chip" data-drawer-filter="ai">AI &amp; Agents</button>
+              <button type="button" class="drawer-chip" data-drawer-filter="knowledge">Practice</button>
+              <button type="button" class="drawer-chip" data-drawer-filter="creative">Creative &amp; 3D</button>
+            </div>
+            <button class="drawer-close" id="drawer-close-btn" type="button" aria-label="Close projects">✕</button>
+          </div>
+        </div>
+        <div class="drawer-grid" id="drawer-grid"></div>
+      </section>
+
+      <!-- Stack Modal -->
+      <div class="overlay-backdrop dark-backdrop" id="stack-backdrop" hidden></div>
+      <section class="modal-card stack-modal" id="stack-modal" role="dialog" aria-modal="true" aria-labelledby="stack-modal-title" hidden>
+        <div class="modal-top-row">
+          <span class="modal-eyebrow">TOOLS &amp; SYSTEMS</span>
+          <button class="modal-close" data-close-modal="stack" type="button" aria-label="Close stack modal">✕</button>
+        </div>
+        <h2 id="stack-modal-title">Stack &amp; Practice</h2>
+        <p class="modal-lead">Technologies and thinking frameworks behind the work — from spatial web apps to agent architectures.</p>
+        <div class="stack-groups">
+          <div class="stack-group">
+            <div class="stack-group-head"><h3>Interfaces &amp; Spatial Web</h3><span>92%</span></div>
+            <div class="stack-bar"><i style="width:92%"></i></div>
+            <p>React · TypeScript · Vite · Tailwind CSS · Three.js · GSAP · PWA</p>
+          </div>
+          <div class="stack-group">
+            <div class="stack-group-head"><h3>AI Systems &amp; Agent Design</h3><span>95%</span></div>
+            <div class="stack-bar"><i style="width:95%"></i></div>
+            <p>Gemini API · Live Voice · Agent Blueprints · Verification Protocols · Prompt Architecture</p>
+          </div>
+          <div class="stack-group">
+            <div class="stack-group-head"><h3>Data, Auth &amp; 3D Pipelines</h3><span>84%</span></div>
+            <div class="stack-bar"><i style="width:84%"></i></div>
+            <p>Firebase / Firestore · Realtime WebSockets · Rust Tooling · glTF / GLB · Unreal Engine 5</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About / Profile Modal -->
+      <div class="overlay-backdrop dark-backdrop" id="about-backdrop" hidden></div>
+      <section class="modal-card about-modal" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title" hidden>
+        <button class="modal-close floating-close" data-close-modal="about" type="button" aria-label="Close about modal">✕</button>
+        <div class="about-portrait-col" id="about-portrait-card">
+          <div class="about-orange-frame"></div>
+          <div class="about-portrait-circle">
+            <img src="./assets/portrait.png" alt="Portrait of satori with burnt-orange sun geometry" />
+          </div>
+          <span class="about-badge">@satori-44</span>
+        </div>
+        <div class="about-copy-col">
+          <span class="modal-eyebrow">CREATOR · GARDENER OF SYSTEMS</span>
+          <h2 id="about-title">Hi, I’m satori.</h2>
+          <p class="modal-lead">Building humane AI systems for personal knowledge, symbolic reflection, and meaningful action.</p>
+          <p class="about-body">I design tools, agent blueprints, and creative interfaces that help people think clearly and build with intention — from Stillhouse, an emotional taste archive, to open frameworks for agent design and AI verification.</p>
+          <div class="about-tags">
+            <span>AI Agents</span><span>Knowledge Architecture</span><span>Spatial UI</span><span>Human-Centered</span>
+          </div>
+          <div class="about-links">
+            <a class="yellow-pill" href="https://github.com/satori-44" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="green-pill" href="https://open-taste-board.vercel.app" target="_blank" rel="noopener noreferrer">Stillhouse Live ↗</a>
+            <button class="outline-dark-pill" id="about-view-repos" type="button">All Projects</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Loading curtain -->
+      <div class="intro-curtain" id="intro-curtain" aria-hidden="true">
+        <div class="curtain-logo"><span class="curtain-dot"></span> satori <em>atlas</em></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="./assets/vendor/gsap.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
