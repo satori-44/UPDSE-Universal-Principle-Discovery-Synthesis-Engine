@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/satori-44/UPDSE-Universal-Principle-Discovery-Synthesis-Engine/main/.github/banner.jpg" alt="UPDSE-Universal-Principle-Discovery-Synthesis-Engine banner" width="100%" />
+</p>
+
 # satori — Project Atlas Portfolio
 
 Interactive spatial portfolio for [@satori-44](https://github.com/satori-44), built with HTML, CSS, and GSAP 3D motion.
